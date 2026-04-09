@@ -32,21 +32,21 @@ body {
 
 @font-face {
     font-family: 'TT Lakes Compressed';
-    src: url('/font/TTLakes/TTLakes-Bold.woff');
+    src: url('font/TTLakes/TTLakes-Bold.woff');
     font-weight: 800;
     font-style: normal;
 }
 
 @font-face {
     font-family: 'TT Lakes Compressed';
-    src: url('/font/TTLakes/TTLakes-Light.woff');
+    src: url('font/TTLakes/TTLakes-Light.woff');
     font-weight: 400;
     font-style: normal;
 }
 
 @font-face {
     font-family: 'TT Lakes Compressed';
-    src: url('/font/TTLakes/TTLakes-Medium.woff');
+    src: url('font/TTLakes/TTLakes-Medium.woff');
     font-weight: 500;
     font-style: normal;
 }
@@ -166,7 +166,7 @@ body {
     color: #1B1C21;
     /* border-left: 4px solid #41F6D7;
     border-radius: 3px; */
-    background-image: url(/images/main-tittle-highlight.svg);
+    background-image: url(images/main-tittle-highlight.svg);
     background-position: left center;
     background-repeat: no-repeat;
     background-size: 4px 40px;
@@ -263,7 +263,7 @@ body {
     line-height: 150%;
     letter-spacing: -0.2px;
     font-weight: 500;
-    background-image: url(/images/main-link-icon-expand.svg);
+    background-image: url(images/main-link-icon-expand.svg);
     background-position: left center;
     background-repeat: no-repeat;
     background-size: 24px 24px;
